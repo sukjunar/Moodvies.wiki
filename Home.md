@@ -1,4 +1,4 @@
-# Welcome to the Funky-Bunch wiki! Created October 2018 in Atlanta, GA. 
+# Welcome to the Funky-Bunch wiki!
 
 ## Contributors to the Moodvies Project include:  
 
